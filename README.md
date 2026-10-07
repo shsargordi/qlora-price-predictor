@@ -26,11 +26,11 @@ Evaluated on 200 held-out test examples.
 
 | | Base `Llama-3.2-3B` | Fine-tuned (QLoRA) |
 |---|---|---|
-| MAE | $129.09 | **$60.95** |
-| RMSE | — | $106.05 |
-| R² | — | 0.488 |
+| MAE | $136.66 | **$60.95** |
+| RMSE | $259.33 | $106.05 |
+| R² | -2.060 | 0.488 |
 
-**53% reduction in mean absolute error** after fine-tuning.
+**55% reduction in mean absolute error** after fine-tuning. The base model's negative R² means it performs worse than just guessing the average price every time — fine-tuning is what makes the model's price estimates actually track the real descriptions.
 
 ## Stack
 
