@@ -35,3 +35,11 @@ Evaluated on 200 held-out test examples.
 ## Stack
 
 Python · PyTorch · Transformers · PEFT (LoRA) · bitsandbytes (4-bit quantization) · TRL (SFTTrainer) · Hugging Face Hub
+
+---
+
+## Author
+
+**Shima Sargordi**, AI / ML Engineer, Montreal
+
+[Website](https://shsargordi.github.io) | [LinkedIn](https://www.linkedin.com/in/shima-sargordi-6486597a) | [GitHub](https://github.com/shsargordi)
